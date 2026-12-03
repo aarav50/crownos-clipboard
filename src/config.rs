@@ -40,8 +40,8 @@ mod tests {
     #[test]
     fn defaults_follow_the_config_section() {
         let config = Config::default();
-        assert_eq!(config.history_size, 50);
-        assert_eq!(config.max_entry_bytes, 16 * MIB);
+        assert_eq!(config.history_size, 10);
+        assert_eq!(config.max_entry_bytes, MIB);
         assert!(!config.persist_primary);
     }
 }
